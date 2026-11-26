@@ -1,0 +1,209 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NetCampus - Communication</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 35px 15px;
+  background: #f1f3f6;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.mail {
+  max-width: 620px;
+  margin: auto;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.top {
+  padding: 22px 30px;
+  background: #173b70;
+  color: white;
+}
+
+.top h1 { margin: 0; }
+
+.content { padding: 30px; }
+
+.meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #666;
+}
+
+h2 { color: #173b70; }
+
+p, li { line-height: 1.7; }
+
+.deadline {
+  background: #f3f6fa;
+  border-left: 4px solid #173b70;
+  padding: 14px;
+  margin: 20px 0;
+}
+
+button {
+  background: #2463a6;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.notice {
+  font-size: 11px;
+  color: #777;
+  margin-top: 25px;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+#reveal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #101010;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  overflow-y: auto;
+}
+
+#reveal h1 {
+  color: #ff3333;
+  font-size: clamp(30px, 6vw, 52px);
+  margin-top: 30px;
+}
+
+#reveal img {
+  width: min(90%, 420px);
+  max-height: 55vh;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+#reveal p {
+  font-size: 20px;
+.button-link {
+  display: inline-block;
+  background: #2463a6;
+  color: white;
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="mail">
+
+  <div class="top">
+    <h1>NetCampus</h1>
+    <p>Service informatique</p>
+  </div>
+
+  <div class="content">
+
+    <div class="meta">
+      <strong>De :</strong> NetCampus - Simulation pédagogique<br>
+      <strong>Objet :</strong> Mise à jour des politiques de cybersécurité
+    </div>
+
+    <h2>Mise à jour des politiques de cybersécurité</h2>
+
+    <p>Bonjour,</p>
+
+    <p>
+      Dans le cadre de l'amélioration de la sécurité
+      de notre environnement numérique, découvrez
+      les nouvelles politiques de cybersécurité.
+    </p>
+
+    <ul>
+      <li>Sécurité des mots de passe</li>
+      <li>Double authentification</li>
+      <li>Protection des données personnelles</li>
+      <li>Vigilance face aux courriels suspects</li>
+    </ul>
+
+    <div class="deadline">
+      <strong>Information importante</strong>
+      <p>Date limite fictive : 30 novembre 2026.</p>
+    </div>
+
+    <p>
+      Consultez les informations pédagogiques
+      présentées dans cette simulation.
+    </p>
+
+    <a href="#reveal" class="button-link"
+   onclick="
+   document.getElementById('reveal').style.display='block';
+   return false;
+   ">
+  Consulter les nouvelles politiques
+</a>
+
+
+    <div class="notice">
+      Simulation pédagogique NetCampus.
+    </div>
+
+  </div>
+</div>
+
+
+
+<div id="reveal">
+
+  <h1>Ben Alors </h1>
+
+  <img
+    src="https://th.bing.com/th/id/OIP.97LjJnz_1qxXHG_w2H8zLAHaDt?w=316&h=175&c=7&r=0&o=7&pid=1.7&rm=3"
+    
+  >
+
+  <p>
+    Même LeBron est déçu
+  </p>
+
+  <h2 style="color:white">
+    C'était une simulation de phishing !
+  </h2>
+
+  <p>
+    il faut penser toujours à vérifier les liens
+    avant de cliquer.
+  </p>
+
+  <p style="font-size:13px;color:#aaa">
+    Exercice pédagogique de cybersécurité - NetCampus.
+  </p>
+
+ 
+</div>
+
+</body>
+</html>
+
+
